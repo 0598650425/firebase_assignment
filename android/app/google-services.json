@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "12132455176",
+    "project_id": "fir-assignment-3135c",
+    "storage_bucket": "fir-assignment-3135c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:12132455176:android:a32ff9bdd0d7ff907f12bd",
+        "android_client_info": {
+          "package_name": "com.example.firebase_assignment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEUu_6gbBQ7-sH2s9mhUq3_-qqUmxwXqc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

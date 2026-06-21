@@ -1,0 +1,29 @@
+name: firebase_assignment
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # مكتبة الأيقونات الافتراضية
+  cupertino_icons: ^1.0.8
+
+  # مكتبة Firebase الأساسية (الإصدار الأحدث المتوافق)
+  firebase_core: ^3.15.2
+
+  # مكتبة Cloud Firestore (الإصدار الأحدث المتوافق)
+  cloud_firestore: ^5.6.9
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
